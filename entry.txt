@@ -1,0 +1,1 @@
+It works on my machine because my machine has the one .env file I forgot to commit and the confidence to hide it.
